@@ -22,3 +22,4 @@
 
 * group results discussion at the end of class
 * Project 4 tutorials
+     * Dec 14: 7:30 pm. 
